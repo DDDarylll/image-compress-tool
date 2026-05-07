@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.local
+
+# 日志与缓存
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+.cache/
+.parcel-cache/
+.vite/
+
+# 环境变量（勿提交密钥）
+.env
+.env.*
+!.env.example
+
+# 测试覆盖率
+coverage/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 编辑器（按需保留团队共享配置时可删掉下一行）
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# 可选：本地打包 / 临时文件
+*.tmp
+*.temp
+.temp/
